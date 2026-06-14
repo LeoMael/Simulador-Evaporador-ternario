@@ -1,6 +1,6 @@
-# Manual de Usuario: Simulador de Destilación Flash Ternario (Ejemplo 9.5)
+# Manual de Usuario: Simulador de Evaporación Flash Ternaria (Ejemplo 9.5)
 
-¡Bienvenido al **Simulador de Destilación Flash Ternario**! Esta herramienta interactiva resuelve y visualiza el equilibrio de fases líquido-vapor para el sistema Benceno, Tolueno y o-Xileno a 100 °C y 1 atm de presión, correspondiente al **Ejemplo 9.5** del libro de texto.
+¡Bienvenido al **Simulador de Evaporación Flash Ternario**! Esta herramienta interactiva resuelve y visualiza el equilibrio de fases líquido-vapor para el sistema Benceno, Tolueno y o-Xileno a 100 °C y 1 atm de presión, correspondiente al **Ejemplo 9.5** del libro de texto.
 
 ---
 
@@ -34,7 +34,7 @@ Este simulador cuenta con una interfaz cyberpunk en tonos violeta, magenta y oro
 
 ### B. Panel de Visualización en Pestañas (Derecha)
 Para una organización más limpia, puedes alternar entre tres vistas interactivas usando las pestañas superiores:
-1. **Cámara Flash SVG**: Representa un separador de gas-líquido horizontal industrial. El oleaje del líquido en el fondo se extiende de manera longitudinal, y las burbujas y rociado de gotas reaccionan en tiempo real a los flujos calculados. Cuenta con manómetros analógicos y visores de nivel.
+1. **Cámara Flash SVG**: Representa un separador de gas-líquido vertical de alta capacidad. El oleaje del líquido se acumula en el fondo del tambor, y las burbujas, el spray de atomización lateral y las gotas de condensado reaccionan en tiempo real a los flujos calculados. Cuenta con manómetros analógicos y visores de nivel.
 2. **Distribución Molar**: Gráfico de barras que compara las fracciones molares z_F (alimentación), x_W (líquido) e y_D (vapor) para Benzene, Toluene y o-Xylene.
 3. **Iteraciones del Solver**: Muestra el paso a paso detallado de la convergencia numérica de Newton-Raphson, exponiendo los valores calculados de W/D, la suma resultante de y_D y la derivada del sistema en cada iteración (iniciando en W/D = 3.0 como en el libro).
 

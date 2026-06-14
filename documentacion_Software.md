@@ -72,9 +72,9 @@ La convergencia se logra típicamente en 4 iteraciones partiendo del guess de li
 
 La aplicación se estructura como una Single Page Application (SPA) modular:
 
-* **[App.jsx](file:///home/mael/LEO/UNAP/Work_UNAP/evaporador-ternario/src/App.jsx)**: Componente orquestador. Ejecuta las iteraciones del solucionador y controla el sistema de pestañas interactivas del panel de resultados. Implementa la generación de archivos Excel binarios con celdas de formato específico y merges de diseño.
-* **[ProcessDiagramHorizontal.jsx](file:///home/mael/LEO/UNAP/Work_UNAP/evaporador-ternario/src/components/ProcessDiagramHorizontal.jsx)**: Cámara horizontal interactiva SVG. Representa el separador horizontal con lecho longitudinal de líquido ondulante, cono de aspersión y demister vertical.
-* **[TernaryTable.jsx](file:///home/mael/LEO/UNAP/Work_UNAP/evaporador-ternario/src/components/TernaryTable.jsx)**: Grilla de entrada en mmHg para presiones de saturación y fracciones de alimentación, con detector y normalizador de desbalanceos.
-* **[FileUploader.jsx](file:///home/mael/LEO/UNAP/Work_UNAP/evaporador-ternario/src/components/FileUploader.jsx)**: Cargador de CSV/Excel con generador de plantilla integrado de tres componentes.
-* **[MetricsGrid.jsx](file:///home/mael/LEO/UNAP/Work_UNAP/evaporador-ternario/src/components/MetricsGrid.jsx)**: Tarjetas de control térmico y flujos residual/destilado en moles.
-* **[CompositionChart.jsx](file:///home/mael/LEO/UNAP/Work_UNAP/evaporador-ternario/src/components/CompositionChart.jsx)**: Gráfico de barras que compara z_F frente a x_W e y_D usando la paleta de colores de realce (púrpura, magenta, ámbar).
+* **[App.jsx](./src/App.jsx)**: Componente orquestador. Ejecuta las iteraciones del solucionador y controla el sistema de pestañas interactivas del panel de resultados. Implementa la generación de archivos Excel binarios con celdas de formato específico y merges de diseño.
+* **[ProcessDiagramVertical.jsx](./src/components/ProcessDiagramVertical.jsx)**: Cámara vertical interactiva SVG. Representa el separador vertical de alta capacidad con lecho de líquido ondulante, aspersión atomizada lateral y demister de malla superior.
+* **[TernaryTable.jsx](./src/components/TernaryTable.jsx)**: Grilla de entrada en mmHg para presiones de saturación y fracciones de alimentación, con detector y normalizador de desbalanceos.
+* **[FileUploader.jsx](./src/components/FileUploader.jsx)**: Cargador de CSV/Excel con generador de plantilla integrado de tres componentes.
+* **[MetricsGrid.jsx](./src/components/MetricsGrid.jsx)**: Tarjetas de control térmico y flujos residual/destilado en moles.
+* **[CompositionChart.jsx](./src/components/CompositionChart.jsx)**: Gráfico de barras que compara z_F frente a x_W e y_D usando la paleta de colores de realce (púrpura, magenta, ámbar).
